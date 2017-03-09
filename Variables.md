@@ -30,4 +30,4 @@ Data in Elixir is immutable: its contents can't be changed. But variables can be
 Rebiding does not mutate the existing memory location. It reserves new memomry and reassigns the symbolic name to the new location.
 
 You should always be aware of the fact that data is immutable. Once a memory location is occupied with data, it can't be modified until its released. But variables can be rebound, which makes them point to a different memory location. 
-*Thus variables are mutable, whereas the data they point to is immutable*
+**_Thus variables are mutable, whereas the data they point to is immutable_**
