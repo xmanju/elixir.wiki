@@ -1,0 +1,2 @@
+Erlang processes are completely isolated from each other. They share no memory, and a crash of one process does not cause a crash of other processes. This helps you isolate the effect of an unexpected error. If something bad happens, it has only a local impact.
+![](https://github.com/xmanju/elixir/blob/master/images/erlang-vm-beam.png)
