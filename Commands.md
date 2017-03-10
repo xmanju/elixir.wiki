@@ -13,3 +13,5 @@
 `Application.ensure_all_started(:kv)` - Start the entire application including logger application
 
 `iex> :observer.start` - A GUI should pop-up containing all sorts of information about our system, from general statistics to load charts as well as a list of all running processes and applications.
+
+`mix deps.compile` - to compile dependencies
