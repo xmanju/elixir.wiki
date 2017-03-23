@@ -1,6 +1,4 @@
 
-8
-down vote
 Firstly ! and ?
 
 They are naming conventions usually applied to the end of function name and are not any special syntax.
